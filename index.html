@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Car Transport Interstate: The complete Australian guide for 2026. How it works, costs, routes, tips and how to get a free vehicle transport quote." />
+  <title>Car Transport Interstate: The Complete Australian Guide for 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ── TOKENS ───────────────────────────────────────────── */
+    :root {
+      --ink:        #0f1214;
+      --ink-soft:   #3a3f47;
+      --ink-muted:  #6b717a;
+      --surface:    #fafaf8;
+      --paper:      #ffffff;
+      --rule:       #e4e2dc;
+      --accent:     #d4420b;
+      --accent-dk:  #a83209;
+      --accent-lt:  #fff0eb;
+      --gold:       #c8960a;
+      --step-bg:    #0f2236;
+      --step-text:  #e8f4fd;
+
+      --ff-display: 'Playfair Display', Georgia, serif;
+      --ff-body:    'Source Serif 4', Georgia, serif;
+      --ff-ui:      'Barlow', system-ui, sans-serif;
+
+      --max-w: 780px;
+      --gap:   clamp(1.5rem, 4vw, 2.5rem);
+    }
+
+    /* ── RESET ───────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--ff-body);
+      font-size: clamp(1rem, 2.2vw, 1.125rem);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── TOP BAR ─────────────────────────────────────────── */
+    .topbar {
+      background: var(--ink);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.65rem 2rem;
+      font-family: var(--ff-ui);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .topbar__brand {
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: 0.1em;
+    }
+    .topbar__tag { color: #8a9099; }
+
+    /* ── HERO ────────────────────────────────────────────── */
+    .hero {
+      background: var(--step-bg);
+      position: relative;
+      overflow: hidden;
+      padding: clamp(3rem, 8vw, 5.5rem) 2rem clamp(2.5rem, 6vw, 4rem);
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 50%, rgba(212,66,11,0.18) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 80% at 10% 100%, rgba(200,150,10,0.10) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    /* road stripe decoration */
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 4px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--accent) 0px, var(--accent) 60px,
+        transparent 60px, transparent 90px
+      );
+    }
+    .hero__inner {
+      position: relative;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .hero__kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--ff-ui);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+    .hero__kicker::before {
+      content: '';
+      display: block;
+      width: 28px; height: 2px;
+      background: var(--accent);
+    }
+    .hero h1 {
+      font-family: var(--ff-display);
+      font-size: clamp(2rem, 5.5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.15;
+      color: #fff;
+      max-width: 680px;
+      margin-bottom: 1.4rem;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+    .hero__lead {
+      color: #aab4bf;
+      font-size: clamp(0.95rem, 2vw, 1.05rem);
+      max-width: 580px;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+    .hero__meta {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      font-family: var(--ff-ui);
+      font-size: 0.78rem;
+      color: #6d7882;
+    }
+    .hero__meta span { display: flex; align-items: center; gap: 0.35rem; }
+    .hero__meta svg { width: 14px; height: 14px; fill: var(--accent); }
+
+    /* ── LAYOUT ──────────────────────────────────────────── */
+    .page-wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: clamp(2rem, 5vw, 3.5rem) 1.5rem clamp(3rem, 8vw, 5rem);
+    }
+
+    /* ── INTRO PARA ──────────────────────────────────────── */
+    .intro-para {
+      font-size: clamp(1.05rem, 2.5vw, 1.18rem);
+      line-height: 1.85;
+      color: var(--ink-soft);
+      border-left: 3px solid var(--accent);
+      padding-left: 1.4rem;
+      margin-bottom: var(--gap);
+    }
+
+    /* ── SECTION ─────────────────────────────────────────── */
+    section { margin-bottom: calc(var(--gap) * 1.6); }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: var(--ff-ui);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    .section-label::before {
+      content: '';
+      display: block;
+      width: 18px; height: 2px;
+      background: var(--accent);
+    }
+
+    h2 {
+      font-family: var(--ff-display);
+      font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink);
+      margin-bottom: 1.1rem;
+    }
+
+    p { margin-bottom: 1.2rem; color: var(--ink-soft); }
+    p:last-child { margin-bottom: 0; }
+
+    strong { color: var(--ink); font-weight: 600; }
+
+    hr.divider {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: calc(var(--gap) * 1.4) 0;
+    }
+
+    /* ── REASON CARDS ────────────────────────────────────── */
+    .reason-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1rem;
+      margin-top: 1.4rem;
+    }
+    .reason-card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 1.3rem 1.4rem;
+      position: relative;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .reason-card:hover {
+      box-shadow: 0 6px 24px rgba(0,0,0,0.07);
+      transform: translateY(-2px);
+    }
+    .reason-card__icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.6rem;
+      display: block;
+    }
+    .reason-card h3 {
+      font-family: var(--ff-ui);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.45rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .reason-card p {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      margin: 0;
+      color: var(--ink-muted);
+    }
+
+    /* ── STEP LIST ───────────────────────────────────────── */
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 1.4rem;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .step-item {
+      display: grid;
+      grid-template-columns: 60px 1fr;
+      align-items: stretch;
+      border-bottom: 1px solid var(--rule);
+    }
+    .step-item:last-child { border-bottom: none; }
+    .step-num {
+      background: var(--step-bg);
+      color: var(--accent);
+      font-family: var(--ff-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.2rem 0;
+      line-height: 1;
+    }
+    .step-body {
+      padding: 1.1rem 1.4rem;
+      background: var(--paper);
+    }
+    .step-body strong {
+      display: block;
+      font-family: var(--ff-ui);
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      margin-bottom: 0.3rem;
+    }
+    .step-body p {
+      font-size: 0.92rem;
+      margin: 0;
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+    .step-body a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s;
+    }
+    .step-body a:hover { border-color: var(--accent); }
+
+    /* ── COMPARISON CARDS ────────────────────────────────── */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.4rem;
+    }
+    @media (max-width: 560px) { .compare-grid { grid-template-columns: 1fr; } }
+    .compare-card {
+      border-radius: 8px;
+      padding: 1.5rem;
+      border: 1px solid var(--rule);
+    }
+    .compare-card--open {
+      background: var(--paper);
+    }
+    .compare-card--enclosed {
+      background: var(--step-bg);
+      border-color: transparent;
+    }
+    .compare-card__badge {
+      display: inline-block;
+      font-family: var(--ff-ui);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.6rem;
+      border-radius: 3px;
+      margin-bottom: 0.8rem;
+    }
+    .compare-card--open .compare-card__badge {
+      background: #e8f5e9;
+      color: #2e7d32;
+    }
+    .compare-card--enclosed .compare-card__badge {
+      background: var(--accent);
+      color: #fff;
+    }
+    .compare-card h3 {
+      font-family: var(--ff-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+    .compare-card--open h3 { color: var(--ink); }
+    .compare-card--enclosed h3 { color: #fff; }
+    .compare-card p {
+      font-size: 0.9rem;
+      line-height: 1.65;
+    }
+    .compare-card--open p { color: var(--ink-muted); }
+    .compare-card--enclosed p { color: #8faec5; }
+
+    /* ── PRICING TABLE ───────────────────────────────────── */
+    .price-intro {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--gold);
+      border-radius: 0 6px 6px 0;
+      padding: 1rem 1.3rem;
+      margin-bottom: 1.4rem;
+      font-family: var(--ff-ui);
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+    }
+    .price-intro strong { color: var(--gold); }
+    .route-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--ff-ui);
+      font-size: 0.9rem;
+      margin-bottom: 1.2rem;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--rule);
+    }
+    .route-table thead tr {
+      background: var(--step-bg);
+      color: var(--step-text);
+    }
+    .route-table th {
+      padding: 0.8rem 1rem;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+    .route-table td {
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--rule);
+      color: var(--ink-soft);
+    }
+    .route-table tbody tr:last-child td { border-bottom: none; }
+    .route-table tbody tr:nth-child(even) td { background: #f7f7f5; }
+    .route-table tbody tr:hover td { background: var(--accent-lt); }
+    .route-table .price { font-weight: 600; color: var(--ink); white-space: nowrap; }
+    .route-table .km { color: var(--ink-muted); font-size: 0.82rem; }
+    .cost-factors {
+      background: #fff9f7;
+      border: 1px solid #f2c9bd;
+      border-radius: 6px;
+      padding: 1rem 1.3rem;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+    .cost-factors strong { color: var(--accent); display: block; margin-bottom: 0.3rem; font-family: var(--ff-ui); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.07em; }
+
+    /* ── DOOR VS DEPOT ───────────────────────────────────── */
+    .split-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.4rem;
+    }
+    @media (max-width: 560px) { .split-compare { grid-template-columns: 1fr; } }
+    .split-card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 1.4rem;
+    }
+    .split-card__head {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.7rem;
+    }
+    .split-card__icon {
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem;
+    }
+    .split-card--d2d .split-card__icon { background: var(--accent-lt); }
+    .split-card--depot .split-card__icon { background: #e8f0fe; }
+    .split-card h3 {
+      font-family: var(--ff-ui);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .split-card p { font-size: 0.88rem; line-height: 1.65; color: var(--ink-muted); margin: 0; }
+    .split-card__tag {
+      display: inline-block;
+      margin-top: 0.8rem;
+      font-family: var(--ff-ui);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.22rem 0.55rem;
+      border-radius: 3px;
+    }
+    .split-card--d2d .split-card__tag { background: var(--accent-lt); color: var(--accent-dk); }
+    .split-card--depot .split-card__tag { background: #e8f0fe; color: #2850b8; }
+
+    /* ── CHECKLIST ───────────────────────────────────────── */
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      margin-top: 1.2rem;
+    }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+      color: var(--ink-soft);
+      line-height: 1.6;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+    }
+    .check-list li::before {
+      content: '✓';
+      flex-shrink: 0;
+      width: 22px; height: 22px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      font-family: var(--ff-ui);
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 50%;
+      margin-top: 1px;
+    }
+
+    /* ── PROVIDER CHECKLIST ──────────────────────────────── */
+    .provider-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      margin-top: 1.2rem;
+    }
+    .provider-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 1.1rem 1.3rem;
+    }
+    .provider-item__num {
+      flex-shrink: 0;
+      font-family: var(--ff-display);
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--rule);
+      line-height: 1;
+      margin-top: 2px;
+    }
+    .provider-item h3 {
+      font-family: var(--ff-ui);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.25rem;
+    }
+    .provider-item p {
+      font-size: 0.88rem;
+      margin: 0;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    /* ── TIMING TABLE ────────────────────────────────────── */
+    .timing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 0.8rem;
+      margin-top: 1.2rem;
+    }
+    .timing-card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 1.1rem 1.2rem;
+      text-align: center;
+    }
+    .timing-card__days {
+      font-family: var(--ff-display);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 0.2rem;
+    }
+    .timing-card__unit {
+      font-family: var(--ff-ui);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--ink-muted);
+      margin-bottom: 0.5rem;
+    }
+    .timing-card__label {
+      font-family: var(--ff-ui);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* ── TIPS SECTION ────────────────────────────────────── */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 0.9rem;
+      margin-top: 1.2rem;
+    }
+    .tip-card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 1.2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .tip-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s ease;
+    }
+    .tip-card:hover::after { transform: scaleX(1); }
+    .tip-card h3 {
+      font-family: var(--ff-ui);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .tip-card p { font-size: 0.87rem; margin: 0; color: var(--ink-muted); line-height: 1.6; }
+
+    /* ── CTA BLOCK ───────────────────────────────────────── */
+    .cta-block {
+      background: var(--step-bg);
+      border-radius: 10px;
+      padding: clamp(1.8rem, 4vw, 2.8rem) clamp(1.5rem, 4vw, 2.5rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-top: var(--gap);
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-block::before {
+      content: '';
+      position: absolute;
+      top: -40px; right: -40px;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(212,66,11,0.2) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-block__text { position: relative; }
+    .cta-block__text p {
+      font-family: var(--ff-ui);
+      font-size: 0.82rem;
+      color: #6d8fa8;
+      margin: 0;
+    }
+    .cta-block__text h2 {
+      font-family: var(--ff-display);
+      font-size: clamp(1.2rem, 3vw, 1.6rem);
+      color: #fff;
+      margin-bottom: 0.3rem;
+    }
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent);
+      color: #fff;
+      font-family: var(--ff-ui);
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 0.85rem 1.8rem;
+      border-radius: 4px;
+      white-space: nowrap;
+      transition: background 0.2s, transform 0.15s;
+      position: relative;
+    }
+    .cta-btn:hover {
+      background: var(--accent-dk);
+      transform: translateY(-1px);
+    }
+    .cta-btn svg { width: 16px; height: 16px; fill: #fff; }
+
+    /* inline CTA link */
+    .inline-cta {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-family: var(--ff-ui);
+      border-bottom: 1.5px solid transparent;
+      transition: border-color 0.15s;
+    }
+    .inline-cta:hover { border-color: var(--accent); }
+
+    /* ── CONCLUSION ──────────────────────────────────────── */
+    .conclusion {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 2rem 2.2rem;
+      margin-top: var(--gap);
+    }
+    .conclusion h2 { margin-bottom: 0.9rem; }
+    .conclusion p { font-size: 1rem; }
+
+    /* ── FOOTER ──────────────────────────────────────────── */
+    .footer {
+      background: var(--ink);
+      color: #6d7882;
+      text-align: center;
+      padding: 1.6rem 2rem;
+      font-family: var(--ff-ui);
+      font-size: 0.78rem;
+    }
+    .footer a { color: var(--accent); text-decoration: none; }
+
+    /* ── ANIMATIONS ──────────────────────────────────────── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero__inner > * {
+      animation: fadeUp 0.55s ease both;
+    }
+    .hero__inner > *:nth-child(1) { animation-delay: 0.05s; }
+    .hero__inner > *:nth-child(2) { animation-delay: 0.15s; }
+    .hero__inner > *:nth-child(3) { animation-delay: 0.25s; }
+    .hero__inner > *:nth-child(4) { animation-delay: 0.35s; }
+
+    /* ── RESPONSIVE ──────────────────────────────────────── */
+    @media (max-width: 640px) {
+      .topbar { padding: 0.6rem 1rem; }
+      .hero { padding: 2.5rem 1.2rem 2rem; }
+      .page-wrap { padding: 1.5rem 1.1rem 3rem; }
+      .reason-grid { grid-template-columns: 1fr; }
+      .tips-grid { grid-template-columns: 1fr; }
+      .timing-grid { grid-template-columns: 1fr 1fr; }
+      .cta-block { flex-direction: column; text-align: center; }
+      .route-table th, .route-table td { padding: 0.6rem 0.7rem; font-size: 0.82rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <a href="https://fastcarmover.com/" class="topbar__brand">FastCarMover.com.au</a>
+    <span class="topbar__tag">Australia-Wide Vehicle Transport</span>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero__inner">
+      <span class="hero__kicker">Complete Australian Guide · 2026</span>
+      <h1>Car Transport <em>Interstate</em>:<br>Everything You Need to Know</h1>
+      <p class="hero__lead">Australia is enormous. Whether you're relocating, buying interstate, or sending a vehicle to family — professional car transport makes crossing state borders simple, safe, and affordable.</p>
+      <div class="hero__meta">
+        <span>
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+          10 min read
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+          Australia-Wide
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+          Updated May 2026
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="page-wrap">
+
+    <!-- INTRO -->
+    <p class="intro-para">The drive from Sydney to Perth alone is roughly 4,000 kilometres — a journey that would take four or five days behind the wheel. Add a breakdown, or the stress of driving an unfamiliar vehicle you just bought online, and that "road trip" becomes a nightmare. That's exactly why <strong>car transport interstate</strong> has become one of the most practical and widely used services for Australians moving vehicles across state borders.</p>
+
+    <p>Whether you're relocating for work, purchasing a car from an interstate seller, sending a vehicle to a family member, or clearing out an estate, professional interstate car transport takes the distance out of the equation. Here's everything you need to know before you book.</p>
+
+    <hr class="divider" />
+
+    <!-- WHAT IS IT -->
+    <section>
+      <span class="section-label">Definition</span>
+      <h2>What Is Car Transport Interstate?</h2>
+      <p>Interstate car transport — sometimes called vehicle shipping, car freight, or auto transport — is the process of having a professional carrier move your vehicle from one state or territory to another using a purpose-built truck or multi-car carrier.</p>
+      <p>Instead of driving hundreds or thousands of kilometres yourself, a transport company picks up your car, loads it securely onto a carrier, and delivers it to your nominated destination. Depending on the service you choose, that could be straight to your front door or to a depot near you.</p>
+      <p>It's a service used every day by private individuals, car dealerships, fleet managers, auction buyers, and businesses of all sizes right across Australia.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- REASONS -->
+    <section>
+      <span class="section-label">Use Cases</span>
+      <h2>The Most Common Reasons Australians Use Interstate Car Transport</h2>
+      <p>The scenarios that bring people to interstate vehicle transport are more varied than you might expect:</p>
+      <div class="reason-grid">
+        <div class="reason-card">
+          <span class="reason-card__icon">✈️</span>
+          <h3>Relocating Interstate</h3>
+          <p>Moving to a new state for work or lifestyle is stressful enough without a long solo drive. Shipping your car means you can fly, settle in, and have your vehicle waiting for you.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-card__icon">🛒</span>
+          <h3>Buying a Car Online or at Auction</h3>
+          <p>So many Australians now buy vehicles from interstate dealerships, private sellers, or online auctions. Car transport interstate has become a standard part of the purchase process.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-card__icon">👨‍👩‍👧</span>
+          <h3>Sending a Car to Family</h3>
+          <p>Gifting or lending a vehicle to family members in another state is straightforward when you have a reliable transport service handling the logistics.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-card__icon">🏖️</span>
+          <h3>Seasonal Relocations</h3>
+          <p>People who split time between states — holiday homes, seasonal work, grey nomads — regularly use interstate transport to keep vehicles where they're needed.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-card__icon">🏢</span>
+          <h3>Business &amp; Fleet Movements</h3>
+          <p>Companies regularly relocate staff vehicles, trade vehicles, and fleet cars between states as part of normal operations.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- HOW IT WORKS -->
+    <section>
+      <span class="section-label">Process</span>
+      <h2>How Interstate Car Transport Works: Step by Step</h2>
+      <p>The process is simpler than most people expect:</p>
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <strong>Get a Quote</strong>
+            <p>You provide the pickup location, delivery address, vehicle make, model, and condition. To get the best deal, it's worth comparing a few providers. Start by grabbing a <a href="https://fastcarmover.com/" class="inline-cta">Vehicle Transport Quote</a> to understand the going rate for your specific route and vehicle type.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <strong>Book and Confirm</strong>
+            <p>Once you're happy with the quote, confirm the booking. You'll receive scheduling details including an estimated pickup window and delivery timeframe.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <strong>Vehicle Inspection &amp; Handover</strong>
+            <p>Before your car is loaded, the transport team records its current condition — any existing marks, scratches, or damage are noted. Keep a copy and take your own photos for peace of mind.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <strong>Loading &amp; Transit</strong>
+            <p>Your vehicle is loaded onto the carrier — either an open multi-car truck for standard vehicles, or an enclosed trailer for premium or classic cars. It's then transported to your destination.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">05</div>
+          <div class="step-body">
+            <strong>Delivery &amp; Sign-Off</strong>
+            <p>On arrival, your vehicle is unloaded and delivered to the agreed address. A final condition check confirms it arrived in the same state it left. Sign off and you're done.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- OPEN VS ENCLOSED -->
+    <section>
+      <span class="section-label">Transport Options</span>
+      <h2>Open vs Enclosed Transport: Which Do You Need?</h2>
+      <p>This is one of the first choices you'll make when booking, and it has a direct impact on both cost and protection.</p>
+      <div class="compare-grid">
+        <div class="compare-card compare-card--open">
+          <span class="compare-card__badge">Most Popular</span>
+          <h3>Open Transport</h3>
+          <p>The standard option and right choice for most everyday vehicles — sedans, SUVs, utes, hatchbacks, vans, and 4WDs. Your car rides on an open multi-vehicle carrier. Open transport is how the majority of vehicles are moved across Australia every single day, and vehicles arrive in the same condition they left in.</p>
+        </div>
+        <div class="compare-card compare-card--enclosed">
+          <span class="compare-card__badge">Premium Option</span>
+          <h3>Enclosed Transport</h3>
+          <p>Typically used for prestige vehicles, classic cars, race cars, or restored vehicles. An enclosed trailer provides full protection from weather, road debris, and prying eyes. It runs 25–35% above the equivalent open transport rate — but for the right vehicle, worth every cent.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- COST -->
+    <section>
+      <span class="section-label">Pricing Guide</span>
+      <h2>How Much Does Car Transport Interstate Cost in Australia?</h2>
+      <p>Pricing depends on several variables, but here's a realistic breakdown to help you budget.</p>
+      <div class="price-intro">
+        Industry rule of thumb: <strong>$0.40 to $0.60 per kilometre</strong> for a standard sedan on open transport. Here's how that translates across Australia's most common routes:
+      </div>
+      <table class="route-table">
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Distance</th>
+            <th>Depot-to-Depot</th>
+            <th>Door-to-Door</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sydney → Melbourne</td>
+            <td class="km">~870 km</td>
+            <td class="price">$350 – $520</td>
+            <td class="price">$450 – $700</td>
+          </tr>
+          <tr>
+            <td>Brisbane → Sydney</td>
+            <td class="km">~920 km</td>
+            <td class="price">$370 – $520</td>
+            <td class="price">$450 – $650</td>
+          </tr>
+          <tr>
+            <td>Melbourne → Brisbane</td>
+            <td class="km">~1,780 km</td>
+            <td class="price">$630 – $850</td>
+            <td class="price">$750 – $980</td>
+          </tr>
+          <tr>
+            <td>Sydney → Perth</td>
+            <td class="km">~4,000 km</td>
+            <td class="price">$1,200 – $1,600</td>
+            <td class="price">$1,400 – $1,800+</td>
+          </tr>
+          <tr>
+            <td>Perth → Darwin</td>
+            <td class="km">~4,050 km</td>
+            <td class="price">$1,500 – $2,000</td>
+            <td class="price">$1,800 – $2,500</td>
+          </tr>
+          <tr>
+            <td>Adelaide → Melbourne</td>
+            <td class="km">~725 km</td>
+            <td class="price">$280 – $380</td>
+            <td class="price">$350 – $450</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="cost-factors">
+        <strong>Factors That Push Costs Higher</strong>
+        Non-running or damaged vehicles · Enclosed transport upgrade · Oversized vehicles (vans, SUVs, 4WDs) · Remote or regional delivery points · Peak booking periods (Christmas, Easter, school holidays) · Urgent or same-week bookings
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- DOOR VS DEPOT -->
+    <section>
+      <span class="section-label">Delivery Method</span>
+      <h2>Door-to-Door vs Depot-to-Depot: Which Is Better?</h2>
+      <p>Both options are widely available — here's how to choose the right one for your situation.</p>
+      <div class="split-compare">
+        <div class="split-card split-card--d2d">
+          <div class="split-card__head">
+            <div class="split-card__icon">🏠</div>
+            <h3>Door-to-Door</h3>
+          </div>
+          <p>The carrier comes to your address for pickup and delivers directly to your nominated destination. The most convenient option — particularly when you're moving a car you can't drive, or timing is tight. Costs a little more because the driver deviates from the main route.</p>
+          <span class="split-card__tag">Best for individuals</span>
+        </div>
+        <div class="split-card split-card--depot">
+          <div class="split-card__head">
+            <div class="split-card__icon">🏭</div>
+            <h3>Depot-to-Depot</h3>
+          </div>
+          <p>You drop the vehicle at the company's nearest depot, and the recipient collects from the depot at the destination. It's cheaper, but requires more coordination. For most private customers, the savings can be quickly offset by the hassle.</p>
+          <span class="split-card__tag">Best for businesses</span>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- CHOOSING A PROVIDER -->
+    <section>
+      <span class="section-label">What to Look For</span>
+      <h2>What to Look for When Choosing a Provider</h2>
+      <p>Not all interstate car transport companies are created equal. Here's what separates a professional, reliable operator from one that's going to cause you grief:</p>
+      <div class="provider-list">
+        <div class="provider-item">
+          <div class="provider-item__num">01</div>
+          <div>
+            <h3>Transparent, Detailed Quoting</h3>
+            <p>Reputable companies are upfront about what's included and what costs extra. Watch out for vague quotes that don't specify whether door-to-door is included or whether a fuel surcharge will appear later.</p>
+          </div>
+        </div>
+        <div class="provider-item">
+          <div class="provider-item__num">02</div>
+          <div>
+            <h3>Insurance &amp; Liability Coverage</h3>
+            <p>Your vehicle should be covered during transit. Confirm what the policy covers and what the excess or claim process looks like before you book.</p>
+          </div>
+        </div>
+        <div class="provider-item">
+          <div class="provider-item__num">03</div>
+          <div>
+            <h3>Experience on Your Specific Route</h3>
+            <p>A company that regularly runs Sydney–Melbourne may not have the same network depth for Darwin–Adelaide. Ask whether they service your route directly or use sub-contractors.</p>
+          </div>
+        </div>
+        <div class="provider-item">
+          <div class="provider-item__num">04</div>
+          <div>
+            <h3>Real Customer Reviews</h3>
+            <p>Genuine reviews — not just testimonials curated on the company's own website — tell you a great deal about how a provider handles delays, damage claims, and communication when things go wrong.</p>
+          </div>
+        </div>
+        <div class="provider-item">
+          <div class="provider-item__num">05</div>
+          <div>
+            <h3>Clear Communication Throughout</h3>
+            <p>The better providers give you tracking updates or at minimum proactive communication about pickup windows and estimated delivery. Going silent after you've handed over your keys is not acceptable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- PREPARE YOUR VEHICLE -->
+    <section>
+      <span class="section-label">Preparation</span>
+      <h2>How to Prepare Your Vehicle for Interstate Transport</h2>
+      <p>A little preparation ensures the process is smooth and protects you if anything goes wrong:</p>
+      <ul class="check-list">
+        <li><strong>Photograph your vehicle thoroughly</strong> before handover — all four sides, the roof, interior, and any existing damage. These are your evidence if a dispute arises.</li>
+        <li><strong>Remove all personal belongings</strong> from the car. Most carriers don't allow personal items inside transported vehicles, and they're typically not covered by transit insurance.</li>
+        <li><strong>Drop the fuel level</strong> to roughly a quarter tank. You don't need a full tank for transport, and most carriers prefer it lighter.</li>
+        <li><strong>Disable any toll accounts or dashcam recording</strong>, and remove any valuable accessories before handover.</li>
+        <li><strong>Note any mechanical quirks</strong> for the driver — an unusual starting procedure, a sensitive alarm, or a sticky handbrake can affect loading and unloading.</li>
+        <li><strong>Confirm the delivery address and contact details</strong> are accurate. A delivery to the wrong address is much harder to fix once the truck is two states away.</li>
+      </ul>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- HOW LONG -->
+    <section>
+      <span class="section-label">Delivery Times</span>
+      <h2>How Long Does Interstate Car Transport Take?</h2>
+      <p>Delivery timeframes vary by route and service type. Here's a rough guide for planning purposes:</p>
+      <div class="timing-grid">
+        <div class="timing-card">
+          <div class="timing-card__days">3–5</div>
+          <div class="timing-card__unit">Business Days</div>
+          <div class="timing-card__label">Short East-Coast Routes<br><small style="color:var(--ink-muted);font-weight:400">Syd–Melb · Bris–Syd</small></div>
+        </div>
+        <div class="timing-card">
+          <div class="timing-card__days">5–7</div>
+          <div class="timing-card__unit">Business Days</div>
+          <div class="timing-card__label">Medium Routes<br><small style="color:var(--ink-muted);font-weight:400">Melbourne → Brisbane</small></div>
+        </div>
+        <div class="timing-card">
+          <div class="timing-card__days">7–14</div>
+          <div class="timing-card__unit">Business Days</div>
+          <div class="timing-card__label">Long-Haul Routes<br><small style="color:var(--ink-muted);font-weight:400">Syd–Perth · Melb–Darwin</small></div>
+        </div>
+      </div>
+      <p style="margin-top:1rem;font-size:0.9rem;color:var(--ink-muted);">Door-to-door service generally adds a day or two compared to depot-to-depot, as the carrier needs to schedule your address into their run.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- TIPS -->
+    <section>
+      <span class="section-label">Money-Saving Tips</span>
+      <h2>Getting the Best Deal on Your Interstate Car Transport</h2>
+      <p>A few practical tips to keep costs in check without compromising on service quality:</p>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <h3>📅 Book Early</h3>
+          <p>Last-minute bookings limit options and often cost more. Booking one to two weeks ahead gives access to more competitive pricing and better scheduling.</p>
+        </div>
+        <div class="tip-card">
+          <h3>📆 Be Flexible with Dates</h3>
+          <p>Give the carrier a pickup window — say, Tuesday to Thursday — rather than a specific day. Flexibility allows them to optimise their loads and pass savings onto you.</p>
+        </div>
+        <div class="tip-card">
+          <h3>🔍 Compare Multiple Quotes</h3>
+          <p>Getting at least three quotes for the same route is the single best way to understand fair market pricing. Start with a <a href="https://fastcarmover.com/" class="inline-cta">Vehicle Transport Quote</a> as your benchmark.</p>
+        </div>
+        <div class="tip-card">
+          <h3>🏭 Consider Depot-to-Depot</h3>
+          <p>If the pickup and delivery depots are reasonably convenient, the savings compared to door-to-door can be significant, particularly on longer routes.</p>
+        </div>
+        <div class="tip-card">
+          <h3>🗓️ Avoid Peak Periods</h3>
+          <p>Christmas, Easter, and school holidays see demand spike and prices rise. If your timeline is flexible, booking around these windows reliably pays off.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BLOCK -->
+    <div class="cta-block">
+      <div class="cta-block__text">
+        <p>Ready to move your vehicle?</p>
+        <h2>Get Your Free Vehicle Transport Quote</h2>
+        <p>Australia-wide · All vehicle types · Fast response</p>
+      </div>
+      <a href="https://fastcarmover.com/" class="cta-btn">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14l-4-4 1.41-1.41L11 13.17l6.59-6.59L19 8l-8 8z"/></svg>
+        Get a Free Quote
+      </a>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion">
+      <h2>Final Thoughts</h2>
+      <p>Car transport interstate is one of those services that, once you've used it properly, becomes your default approach for moving any vehicle across state lines. It's reliable, surprisingly affordable given the distances involved, and far less stressful than attempting a multi-day drive in a vehicle you might not be sure about.</p>
+      <p>The key is doing your homework before you book: compare quotes, confirm what's included, check the company's track record, and prepare your vehicle properly. Do those things and you'll have your car waiting for you at the other end — exactly when and where you need it.</p>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 <a href="https://fastcarmover.com/">FastCarMover.com.au</a> — Australia-Wide Vehicle Transport · All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
